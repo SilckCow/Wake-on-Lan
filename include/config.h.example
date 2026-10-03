@@ -1,0 +1,16 @@
+#ifndef CONFIG_H
+#define CONFIG_H
+
+// ============ WiFi ============
+#define WIFI_SSID       "NomeRete"
+#define WIFI_PASSWORD   "PasswordWiFi"
+
+// ============ Telegram ============
+#define BOT_TOKEN       "1234567890:ABCdefGHIjklMNOpqrsTUVwxyz"
+#define AUTHORIZED_CHAT_ID "123456789"
+
+// ============ PC Target ============
+#define TARGET_MAC      "AA:BB:CC:DD:EE:FF"
+#define TARGET_IP       "192.168.1.50"
+
+#endif
